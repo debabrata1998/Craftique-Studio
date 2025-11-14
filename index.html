@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Craftique Studio</title>
+  <script src="https://unpkg.com/react@17/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-white via-pink-50 to-amber-50">
+  <div id="root"></div>
+
+  <script type="text/babel">
+
+    function CraftiqueStudioWebsite() {
+      return (
+        <div className="min-h-screen text-gray-900 antialiased px-4 py-8 max-w-6xl mx-auto">
+          <h1 className="text-4xl font-serif text-center mb-6">Craftique Studio</h1>
+          <p className="text-center text-lg mb-10">
+            ✨ Crafted with Color, Made with Love — Resin Art • Keyrings • Lippon Art • Custom Gifts
+          </p>
+
+          <div className="rounded-2xl shadow bg-white p-6 mb-10">
+            <h2 className="text-2xl font-semibold mb-4">Gallery</h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+              {[1,2,3,4,5,6,7,8].map(i => (
+                <div key={i} className="bg-white shadow rounded-lg overflow-hidden">
+                  <div className="h-32 bg-pink-100 flex items-center justify-center text-gray-500">
+                    Image {i}
+                  </div>
+                  <div className="p-3">
+                    <div className="font-medium">Product {i}</div>
+                    <div className="text-sm text-gray-500">₹{199 + i*50}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="rounded-2xl shadow bg-white p-6 mb-10">
+            <h2 className="text-xl font-semibold mb-2">Custom Orders</h2>
+            <p className="text-gray-700 mb-4">
+              Choose your own palette, text, size & theme. Perfect for gifting!
+            </p>
+            <a href="https://wa.me/919999999999"
+               className="bg-black text-white px-4 py-2 rounded-lg inline-block">
+               Request on WhatsApp
+            </a>
+          </div>
+
+          <footer className="rounded-2xl shadow bg-white p-6 text-center">
+            <p className="text-gray-700 text-sm">
+              Instagram: @yourhandle • WhatsApp: +91 99999 99999
+            </p>
+            <p className="text-xs text-gray-500 mt-2">
+              © 2025 Craftique Studio. Handmade with love.
+            </p>
+          </footer>
+        </div>
+      );
+    }
+
+    ReactDOM.render(<CraftiqueStudioWebsite />, document.getElementById("root"));
+
+  </script>
+</body>
+</html>
